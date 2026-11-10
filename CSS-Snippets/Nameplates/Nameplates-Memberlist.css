@@ -4,7 +4,7 @@
  *
  * @author Love_Axolotl
  * @authorId 751063943065370644
- * @version 0.0.4
+ * @version 0.0.5
  * @website https://github.com/LoveAxolotl/Discord
  *
  * @import url(https://github.com/LoveAxolotl/Discord/raw/refs/heads/main/CSS-Snippets/Nameplates/Nameplates-Memberlist.css);
@@ -15,15 +15,11 @@
 :root {
   --opacity-left: .2; /* Default: 0.08 */
   --opacity-right: .5; /* Default: 0.2 */
-  --nameplate-img-opacity: .7; /* Default: .6 */
-}
-
-.videoContainer_df39b2 {
-  mask-image: none !important;
+  --nameplate-img-opacity: .7; /* Default: 0.6 */
 }
 
 /* Nameplates visibility - 0.2 is normal, 0.3 is hovered */
-.container_df39b2[style] {
+.container_AFi54G[style] {
     &[style*="rgba(1, 49, 194, 0.2)"] {
         background: linear-gradient(90deg, transparent 0%, rgba(1,49,194,var(--opacity-left)) 20%, rgba(1,49,194,var(--opacity-left)) 50%, rgba(1,49,194,var(--opacity-right)) 100%) !important;
     }
