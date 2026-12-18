@@ -1,0 +1,327 @@
+/*
+ * @name GTA_VI.theme.css
+ * @description Brings back Discord's limited edition GTA theme.
+ * @version 0.0.1
+ * @source https://github.com/LoveAxolotl/Discord/tree/main/CSS-Themes/GTA_VI_Theme/GTA_VI.theme.css
+ * @author Love_Axolotl
+ * @authorId 751063943065370644
+ * @website https://github.com/LoveAxolotl/Discord
+ * 
+ * README: https://github.com/LoveAxolotl/Discord/CSS-Themes/GTA_VI_Theme/README.md
+*/
+
+:root {
+    /*
+    --custom-background-gradient-opacity-mix-amount: 0.8;
+    --custom-background-gradient-chat-opacity-base-light: 0.95;
+    --custom-background-gradient-highest-opacity-base-light: 1;
+    --custom-theme-border-color-amount: 5%;
+    */
+
+    /* <style> for .custom-theme-background */
+    --custom-theme-background: linear-gradient(135deg, var(--custom-theme-primary-color) 0%, #af01f3 33.33%, #ff6698 66.67%, var(--custom-theme-secondary-color) 100%);
+    --custom-theme-primary-color: #4645ff;
+    --custom-theme-secondary-color: #f89a03;
+    --custom-background-gradient-opacity-multiplier: 0.8;
+    --custom-theme-base-color-amount: 50%;
+    --custom-theme-text-color-amount: 38%;
+    --custom-theme-base-color-light-hsl: 36.470588235294095 100% 90%;
+    --custom-theme-base-color-light: rgb(255,235,204);
+    --custom-theme-text-color-light: rgb(1,0,128);
+    --custom-theme-base-color-dark-hsl: 240 100% 5.098039215686274%;
+    --custom-theme-base-color-dark: rgb(0,0,26);
+    --custom-theme-text-color-dark: rgb(255,245,229);
+
+    /* Helper vars */
+    --rgb-low: rgb(var(--custom-background-gradient-color)/var(--custom-background-gradient-low-opacity));
+    --rgb-lower: rgb(var(--custom-background-gradient-color)/var(--custom-background-gradient-lower-opacity));
+    --rgb-lowest: rgb(var(--custom-background-gradient-color)/var(--custom-background-gradient-lowest-opacity));
+    --rgb-high: rgb(var(--custom-background-gradient-color)/var(--custom-background-gradient-high-opacity));
+    --rgb-higher: rgb(var(--custom-background-gradient-color)/var(--custom-background-gradient-higher-opacity));
+    --rgb-highest: rgb(var(--custom-background-gradient-color)/var(--custom-background-gradient-highest-opacity));
+    --rgb-chat: rgb(var(--custom-background-gradient-color)/var(--custom-background-gradient-opacity-chat));
+    --rgb-app-frame: rgb(var(--custom-background-gradient-color)/var(--custom-background-gradient-opacity-app-frame));
+    --bg-gradient-cover: fixed 0 0/cover, var(--custom-theme-background) fixed 0 0 /cover;
+
+    /* Specific .custom-theme-background css vars */
+    --background-gradient-low: linear-gradient(var(--rgb-low), var(--rgb-low)) var(--bg-gradient-cover);
+    --background-gradient-lower: linear-gradient(var(--rgb-lower), var(--rgb-lower)) var(--bg-gradient-cover);
+    --background-gradient-lowest: linear-gradient(var(--rgb-lowest), var(--rgb-lowest)) var(--bg-gradient-cover);
+    --background-gradient-high: linear-gradient(var(--rgb-high), var(--rgb-high)) var(--bg-gradient-cover);
+    --background-gradient-higher: linear-gradient(var(--rgb-higher), var(--rgb-higher)) var(--bg-gradient-cover);
+    --background-gradient-highest: linear-gradient(var(--rgb-highest), var(--rgb-highest)) var(--bg-gradient-cover);
+    --background-gradient-chat: linear-gradient(var(--rgb-chat), var(--rgb-chat)) var(--bg-gradient-cover);
+    --background-gradient-app-frame: linear-gradient(var(--rgb-app-frame), var(--rgb-app-frame)) var(--bg-gradient-cover);
+    --background-gradient-chat-preview: linear-gradient(var(--rgb-chat), var(--rgb-chat)), var(--custom-theme-background);
+}
+
+@supports (color: color-mix(in lch,red,blue)) {
+    html:not(.custom-client-theme) {
+        --custom-app-border-frame-base: color-mix(in oklab, var(--custom-theme-primary-color) 50%, var(--custom-theme-secondary-color) 50%);
+        --app-border-frame: color-mix(in oklab, var(--custom-app-border-frame-base) 24%, var(--border-subtle) 100%)
+    }
+}
+
+/* As long as Discord uses this GTA_VI font, the styling can be used */
+@font-face {
+    font-display: swap;
+    font-family: Pricedown;
+    font-style: normal;
+    font-weight: 700;
+    src: url("https://discord.com/assets/a7bafac436428e6c.woff2") format("woff2")
+}
+
+/* Replace "Love_Axolotl" with your user */
+.username_2i8Bfm[_oldchildren*="Love_Axolotl"] {
+    font-family: Pricedown, gg sans, Arial, sans-serif;
+}
+
+/* Home / Dm icon */
+[data-list-item-id="guildsnav___home"] >.childWrapperNoHoverBg_JJ-hgR {
+    background: var(--background-mod-strong) url("https://i.imgur.com/eAzRve5.png") center/cover no-repeat;
+    width: 48px; height: 48px;
+    >img { display: none }
+}
+
+/*  ------------------------------------------------------------------------   */
+html .markup_ku1OHH code {
+    background: color-mix(in oklab, var(--background-code) 95%, var(--white))
+}
+html .input_-dEX_A {
+    background: var(--input-background-default)
+}
+html .customTheme_tqapBM.auto_tqapBM::-webkit-scrollbar-track {
+    background-color: var(--background-mod-muted)
+}
+html .withBackgroundOverride_gnMEnp.typeWindows_gnMEnp {
+    margin-top: 0;
+    padding-top: 4px
+}
+html .track_TPSqXu {
+    --custom-progressbar-indicator-color: var(--custom-theme-text-color)
+}
+html .progressBar_K-q_T6 {
+    --custom-progressbar-indicator-color: var(--background-brand)
+}
+
+
+html .formWithLoadedChatInput_z_gUBg:before, html .children_ybUK7Z:after {
+    content: unset
+}
+html .container_exAknE:before, html .outer_xhpPJp:after {
+    content: none
+}
+
+
+/* border */
+html .root_tNLPJr, html .outer_xhpPJp {
+    border-color: transparent
+}
+html .tooltip_3_v8qp, html .container_TP1WMf, html .debugPanelStandalone_TP1WMf, html .menu_M3qk4j {
+    border: 1px solid var(--border-strong)
+}
+html .reactionBtn_MmKct8, html .reaction_MmKct8 {
+    border-color: var(--border-strong)
+}
+html .divider_4TfzT5 {
+    border-top-color: var(--border-strong)
+}
+html .isUnread_4TfzT5 {
+    border-color: var(--divider-color)
+}
+
+
+html .quickBar_y2dW7E, html .panel_JnchWv, html .panel_8eCwJY, html .panel_z264eY, html .panel_UQqFnR,
+html .edgeFadeEnd_UQqFnR, html .edgeFadeStart_UQqFnR, html .container_9U6LUN {
+    background: unset
+}
+html .button_9U6LUN .buttonColor_9U6LUN,
+html .button_9U6LUN.buttonColor_9U6LUN {
+    background: var(--background-gradient-low)
+}
+html .button_9U6LUN .buttonColor_9U6LUN:hover,
+html .button_9U6LUN.buttonColor_9U6LUN:hover {
+    background: var(--background-gradient-high)
+}
+
+
+html .bottomRailNotifCenterButton_5dqHTG {
+    padding-top: 12px
+}
+
+
+html .tooltipPointer_3_v8qp, html .bottomRailNotifCenterButton_5dqHTG:before,
+html .sidebar_pog62O:after, html .chatGradientBase_8AE1Qq {
+    display: none;
+}
+
+
+/* --app-frame-border */
+html .panels_pog62O, :where(html) .promptBox_4qBORC, :where(html) .channelTextArea_2x8-Qn, :where(html) .card_nAU-CT {
+    border-color: var(--app-frame-border)
+}
+
+html .reaction_MmKct8.reactionMe_MmKct8 {
+    background-color: hsla(var(--brand-500-hsl)/.15);
+    border-color: var(--brand-500)
+}
+html .reaction_MmKct8.reactionMe_MmKct8 .reactionCount_MmKct8 {
+    color: var(--text-brand)
+}
+
+/* --background-mod-subtle */
+html .reactionBtn_MmKct8, html .reaction_MmKct8 {
+    background-color: var(--background-mod-subtle);
+}
+html .previewWindow_PMtXxb:before, html .container_rc97-L, html .skeletonMessage_tJSWzx, html .bodyTint_zBOVVJ,
+html .topicJumpedContainer_E31ytM, html .container_exAknE, html .container_g2fiji, html .outer_xhpPJp:before,
+html .file_-9z-XO, html .embedFull_XyW1ZT {
+    background: var(--background-mod-subtle)
+}
+
+
+/* --background-mod-normal */
+html .previewWindowFocused_PMtXxb:before,
+html .topicJumpedContainerFocused_E31ytM,
+html .topicItemJumped_E31ytM.topicItemActive_E31ytM .topicJumpedContainerFocused_E31ytM {
+    background: var(--background-mod-normal)
+}
+
+
+/* --background-mod-strong */
+html .topicItemJumped_E31ytM.topicItemActive_E31ytM .topicJumpedContainer_E31ytM {
+    background: var(--background-mod-strong)
+}
+html .folderPreviewWrapper_RTMSuZ {
+    background-color: var(--custom-preview-background, var(--background-mod-strong))
+}
+html .circleIconButton_g8YUxD {
+    background-color: var(--background-mod-strong)
+}
+
+
+html .role_p3g15p {
+    --bg-color: color-mix(in oklab, var(--bg-base-color) 100%, var(--custom-theme-base-color) var(--custom-theme-base-color-amount));
+    background-color: color-mix(in oklch, var(--custom-role-label-color, var(--bg-color)) 10%, var(--bg-color));
+}
+html.theme-light .role_p3g15p {
+    --bg-base-color: hsl(0 calc(var(--saturation-factor, 1) * 0%) 98.431%/1);
+}
+html.theme-dark .role_p3g15p {
+    --bg-base-color: hsl(232.5 calc(var(--saturation-factor, 1) * 6.897%) 22.745%/1);
+}
+html.theme-darker .role_p3g15p {
+    --bg-base-color: hsl(240 calc(var(--saturation-factor, 1) * 5.882%) 13.333%/1);
+}
+html.theme-midnight .role_p3g15p {
+    --bg-base-color: hsl(0 calc(var(--saturation-factor, 1) * 0%) 0%/1);
+}
+
+/* --background-gradient-chat-preview is declared, but not used */
+/* --background-gradient-chat */
+.aside_HbUF2J, .chatContent_z_gUBg, .standalone_Og3lGk, .headerContainer_bPh85R, .pageContainer_Z2risO, .container_MG-lb3,
+.container_BkGrJJ, .scroller_tvrI4g, .scroller_jkJlMe, .container_pI94My, .search_67Xl1N, .emptyPage_pHGfKY, .state_ud2t7e,
+.container_HeWz1C, .header_HeWz1C, .overlayLoading_r7XZkd, .summaryEndIcon_a7hhRZ, .summaryFeedbackWrapper_a7hhRZ,
+.relative_Y0eJLL, .wrapper_oITdBA, .questHomePage_iar92T, .containerSidenav_XtY2mm, .container_zrUwGA, .nowPlayingColumn_zrUwGA,
+.chat_z_gUBg, .imagePlaceholder_W6wEGA, .container_86es0b, .members_86es0b, .member_86es0b, .content_4TfzT5, .messageMask_nVRdhK,
+.wrapper_gFyPwI, .page_Vwa3As, .scroller_0GMCuY, .channelViewMainPanel_ajKoHp, .wrapper_SIFeFa, .backgroundContainer_TgTH47,
+.mainPageScroller_IRnLy8, html .previewWindow_PMtXxb, html .backdrop_zBOVVJ, html .card_zBOVVJ {
+    background: var(--background-gradient-chat);
+}
+html .containerFocused_nVRdhK .messageMask_nVRdhK {
+    background: linear-gradient(var(--background-mod-subtle), var(--background-mod-subtle)), var(--background-gradient-chat)
+}
+.pageBody_fTKmdS {
+    background: var(--background-gradient-chat);
+    background-color: var(--background-base-lower);
+}
+.tabBody_zrUwGA, .loading_zrUwGA, .container_nMe-a6 {
+    background-color: var(--background-gradient-chat);
+}
+.container_xTP3zy,
+.header_xTP3zy {
+    background: var(--background-gradient-chat) !important;
+    background-color: var(--background-base-lower) !important
+}
+html .topFade_zBOVVJ,
+html .bottomFade_zBOVVJ {
+    background: linear-gradient(var(--background-mod-subtle), var(--background-mod-subtle)), var(--background-gradient-chat);
+}
+html .canvas_ajKoHp {
+    --custom-conjure-canvas-shade-opacity: 0;
+    --custom-conjure-canvas-background: var(--background-gradient-chat);
+}
+.avatar_PLU3Jy {
+    background: var(--background-gradient-chat);
+    border-color: var(--background-gradient-chat);
+}
+
+
+/* --background-gradient-app-frame */
+.titleBar_9Aa-7R, .container_FrbQJp, html .withBackgroundOverride_gnMEnp, .bg_Fd0FEH,
+.refresh-fast-follow-guild-bg .bg_Fd0FEH, html .tree_5dqHTG, .channelChatWrapper_hbKzX7,
+.wrapper_hbKzX7, .chatBody_gxtY1y {
+    background: var(--background-gradient-app-frame);
+}
+.tabBar_lg7KTV, .refresh-fast-follow-guild-bg .tabBar_lg7KTV {
+    --custom-channel-tab-background: var(--background-gradient-app-frame)
+}
+
+
+/* --background-gradient-high */
+html .button_9U6LUN .buttonColor_9U6LUN:hover, html .button_9U6LUN.buttonColor_9U6LUN:hover, .mainCard_BkGrJJ,
+.container_H5ozaj, .container_GQJi50, .scroller_Bce46W, .container_g7esM5, .guildSidebar_iar92T,
+.privateChannels_u88IQl, .searchBarComponent_u88IQl {
+    background: var(--background-gradient-high);
+}
+
+
+/* --background-gradient-higher */
+.container_g7esM5:hover {
+    background: var(--background-gradient-higher);
+}
+.upload_JyxBSo {
+    background: var(--background-gradient-higher);
+    background-color: var(--background-surface-high);
+}
+
+
+/* --background-gradient-highest */
+.connStatus_o2jgDU, .background_6BZE6x, .channelTextArea_z_gUBg, .chatInputSurface_EV6q6S, .panels_pog62O,
+.themedBackground_2x8-Qn, :where(html) .channelTextArea_2x8-Qn, .progressContainer_BFMMcK, .backdrop_a-WhHU, 
+html .floating_z264eY:is(:hover,:focus-within) .panel_z264e {
+    background: var(--background-gradient-highest);
+}
+
+
+/* --background-gradient-low */
+.parentContainer_POHM-Y:focus-within .container_POHM-Y, .parentContainer_POHM-Y:hover .container_POHM-Y, .container_fTyxtH,
+.container_OA1iZR, .backdrop_Y0eJLL, .searchBar_i16Ad0, html .button_9U6LUN .buttonColor_9U6LUN,
+html .button_9U6LUN.buttonColor_9U6LUN, .container_x01_g7:hover, .topicsPillTextSelected_j9Vvzj,
+.topicsDropdownHeading_j9Vvzj {
+    background: var(--background-gradient-low);
+}
+
+
+/* --background-gradient-lower */
+.container_POHM-Y, .containerCompact_tPWp69, .sidebarContainer_rhYbEd, .container_oDjP9R, .noChannelFavorites_RvzdCg,
+.background_Y0eJLL, .topicsPillContainer_j9Vvzj, .topicsScroller_j9Vvzj, .screen_gxtY1y, .container_UU236g,
+.container_DV7fsY, .boostContainer_nFRzXP {
+    background: var(--background-gradient-lower);
+}
+
+
+/* --background-gradient-lowest */
+.searchResultsWrap_QHVbp3, .container_rhYbEd, .contentContainer_rhYbEd, .bottomFade_yqbgbe, .expandPill_yqbgbe,
+.listeningAlong_Zar2Rk, .circularButton_Cu5XdA {
+    background: var(--background-gradient-lowest);
+}
+
+
+/* .custom-client-theme */
+.custom-client-theme .searchBar_u88IQl {
+    border-bottom: 1px solid var(--app-frame-border);
+}
+.custom-client-theme .mainPageScroller_IRnLy8 {
+    background: var(--background-base-lower);
+}
