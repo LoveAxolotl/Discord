@@ -1,7 +1,7 @@
 /*
  * @name GTA_VI.theme.css
  * @description Brings back Discord's limited edition GTA theme.
- * @version 0.0.1
+ * @version 0.0.2
  * @source https://github.com/LoveAxolotl/Discord/tree/main/CSS-Themes/GTA_VI_Theme/GTA_VI.theme.css
  * @author Love_Axolotl
  * @authorId 751063943065370644
@@ -10,7 +10,8 @@
  * README: https://github.com/LoveAxolotl/Discord/CSS-Themes/GTA_VI_Theme/README.md
 */
 
-:root {
+html.theme-light, html .theme-light,
+html.theme-dark, html .theme-dark {
     /*
     --custom-background-gradient-opacity-mix-amount: 0.8;
     --custom-background-gradient-chat-opacity-base-light: 0.95;
@@ -18,7 +19,6 @@
     --custom-theme-border-color-amount: 5%;
     */
 
-    /* <style> for .custom-theme-background */
     --custom-theme-background: linear-gradient(135deg, var(--custom-theme-primary-color) 0%, #af01f3 33.33%, #ff6698 66.67%, var(--custom-theme-secondary-color) 100%);
     --custom-theme-primary-color: #4645ff;
     --custom-theme-secondary-color: #f89a03;
@@ -43,7 +43,6 @@
     --rgb-app-frame: rgb(var(--custom-background-gradient-color)/var(--custom-background-gradient-opacity-app-frame));
     --bg-gradient-cover: fixed 0 0/cover, var(--custom-theme-background) fixed 0 0 /cover;
 
-    /* Specific .custom-theme-background css vars */
     --background-gradient-low: linear-gradient(var(--rgb-low), var(--rgb-low)) var(--bg-gradient-cover);
     --background-gradient-lower: linear-gradient(var(--rgb-lower), var(--rgb-lower)) var(--bg-gradient-cover);
     --background-gradient-lowest: linear-gradient(var(--rgb-lowest), var(--rgb-lowest)) var(--bg-gradient-cover);
@@ -56,13 +55,14 @@
 }
 
 @supports (color: color-mix(in lch,red,blue)) {
-    html:not(.custom-client-theme) {
+    html.theme-light:not(.custom-client-theme), html .theme-light:not(.custom-client-theme),
+    html.theme-dark:not(.custom-client-theme), html .theme-dark.theme-dark:not(.custom-client-theme) {
         --custom-app-border-frame-base: color-mix(in oklab, var(--custom-theme-primary-color) 50%, var(--custom-theme-secondary-color) 50%);
         --app-border-frame: color-mix(in oklab, var(--custom-app-border-frame-base) 24%, var(--border-subtle) 100%)
     }
 }
 
-/* As long as Discord uses this GTA_VI font, the styling can be used */
+/* As long as Discord uses this GTA VI font, the styling can be used */
 @font-face {
     font-display: swap;
     font-family: Pricedown;
@@ -113,7 +113,6 @@ html .container_exAknE:before, html .outer_xhpPJp:after {
 }
 
 
-/* border */
 html .root_tNLPJr, html .outer_xhpPJp {
     border-color: transparent
 }
@@ -203,18 +202,6 @@ html .circleIconButton_g8YUxD {
 html .role_p3g15p {
     --bg-color: color-mix(in oklab, var(--bg-base-color) 100%, var(--custom-theme-base-color) var(--custom-theme-base-color-amount));
     background-color: color-mix(in oklch, var(--custom-role-label-color, var(--bg-color)) 10%, var(--bg-color));
-}
-html.theme-light .role_p3g15p {
-    --bg-base-color: hsl(0 calc(var(--saturation-factor, 1) * 0%) 98.431%/1);
-}
-html.theme-dark .role_p3g15p {
-    --bg-base-color: hsl(232.5 calc(var(--saturation-factor, 1) * 6.897%) 22.745%/1);
-}
-html.theme-darker .role_p3g15p {
-    --bg-base-color: hsl(240 calc(var(--saturation-factor, 1) * 5.882%) 13.333%/1);
-}
-html.theme-midnight .role_p3g15p {
-    --bg-base-color: hsl(0 calc(var(--saturation-factor, 1) * 0%) 0%/1);
 }
 
 /* --background-gradient-chat-preview is declared, but not used */

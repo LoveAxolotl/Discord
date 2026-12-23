@@ -1,0 +1,432 @@
+/*
+ * @name Theme-Midnight.css
+ * @description Theme-Midnight variables.
+ * @version 0.0.2
+ * @source https://github.com/LoveAxolotl/Discord/tree/main/CSS-Themes/GTA_VI_Theme/Theme-Dark/Theme-Midnight.css
+ * @author Love_Axolotl
+ * @authorId 751063943065370644
+ * @website https://github.com/LoveAxolotl/Discord
+ * 
+ * README: https://github.com/LoveAxolotl/Discord/CSS-Themes/GTA_VI_Theme/README.md
+*/
+
+@supports (color:color-mix(in lch,red,blue)) {
+    html.theme-midnight, html .theme-midnight {
+        --ansi-black:color-mix(in oklab,var(--black) 100%,var(--custom-theme-text-color) var(--custom-theme-text-color-amount));
+        --ansi-blue: color-mix(in oklab,var(--blue-new-55) 100%,var(--custom-theme-base-color) var(--custom-theme-base-color-amount));
+        --ansi-bright-black: color-mix(in oklab,var(--neutral-40) 100%,var(--custom-theme-text-color) var(--custom-theme-text-color-amount));
+        --ansi-bright-blue: color-mix(in oklab,var(--illo-blue-40) 100%,var(--custom-theme-base-color) var(--custom-theme-base-color-amount));
+        --ansi-bright-cyan: color-mix(in oklab,var(--teal-new-43) 100%,var(--custom-theme-base-color) var(--custom-theme-base-color-amount));
+        --ansi-bright-green: color-mix(in oklab,var(--illo-green-60) 100%,var(--custom-theme-base-color) var(--custom-theme-base-color-amount));
+        --ansi-bright-magenta: color-mix(in oklab,var(--illo-pink-40) 100%,var(--custom-theme-base-color) var(--custom-theme-base-color-amount));
+        --ansi-bright-red: color-mix(in oklab,var(--red-new-40) 100%,var(--custom-theme-base-color) var(--custom-theme-base-color-amount));
+        --ansi-bright-white: color-mix(in oklab,var(--white) 100%,var(--custom-theme-text-color) var(--custom-theme-text-color-amount));
+        --ansi-bright-yellow: color-mix(in oklab,var(--illo-yellow-70) 100%,var(--custom-theme-base-color) var(--custom-theme-base-color-amount));
+        --ansi-cyan: color-mix(in oklab,var(--teal-new-56) 100%,var(--custom-theme-base-color) var(--custom-theme-base-color-amount));
+        --ansi-green: color-mix(in oklab,var(--green-new-54) 100%,var(--custom-theme-base-color) var(--custom-theme-base-color-amount));
+        --ansi-magenta: color-mix(in oklab,var(--pink-64) 100%,var(--custom-theme-base-color) var(--custom-theme-base-color-amount));
+        --ansi-red: color-mix(in oklab,var(--red-new-52) 100%,var(--custom-theme-base-color) var(--custom-theme-base-color-amount));
+        --ansi-white: color-mix(in oklab,var(--neutral-20) 100%,var(--custom-theme-text-color) var(--custom-theme-text-color-amount));
+        --ansi-yellow: color-mix(in oklab,var(--yellow-new-70) 100%,var(--custom-theme-base-color) var(--custom-theme-base-color-amount));
+        --app-frame-background: color-mix(in oklab,var(--neutral-100) 100%,var(--custom-theme-base-color) var(--custom-theme-base-color-amount));
+        --app-frame-border: color-mix(in oklab,hsl(var(--opacity-20-hsl)/0.2) 100%,hsl(var(--custom-theme-base-color-hsl)/0.2) var(--custom-theme-border-color-amount,var(--custom-theme-base-color-amount)));
+        --app-message-embed-secondary-text: color-mix(in oklab,hsl(var(--white-hsl)/0.7) 100%,hsl(var(--custom-theme-base-color-hsl)/0.7) var(--custom-theme-text-color-amount));
+        --background-accent: color-mix(in oklab,var(--plum-17) 100%,var(--custom-theme-base-color) var(--custom-theme-base-color-amount));
+        --background-base-low: color-mix(in oklab,var(--neutral-100) 100%,var(--custom-theme-base-color) var(--custom-theme-base-color-amount));
+        --background-base-lower: color-mix(in oklab,var(--neutral-100) 100%,var(--custom-theme-base-color) var(--custom-theme-base-color-amount));
+        --background-base-lowest: color-mix(in oklab,var(--neutral-100) 100%,var(--custom-theme-base-color) var(--custom-theme-base-color-amount));
+        --background-code: color-mix(in oklab,hsl(var(--opacity-blurple-8-hsl)/0.0784313725490196) 100%,hsl(var(--custom-theme-base-color-hsl)/0.0784313725490196) var(--custom-theme-base-color-amount));
+        --background-code-addition: color-mix(in oklab,hsl(var(--opacity-green-12-hsl)/0.12156862745098039) 100%,hsl(var(--custom-theme-base-color-hsl)/0.12156862745098039) var(--custom-theme-base-color-amount));
+        --background-code-deletion: color-mix(in oklab,hsl(var(--opacity-red-12-hsl)/0.12156862745098039) 100%,hsl(var(--custom-theme-base-color-hsl)/0.12156862745098039) var(--custom-theme-base-color-amount));
+        --background-feedback-mod-critical: color-mix(in oklab,hsl(var(--opacity-red-8-hsl)/0.0784313725490196) 100%,hsl(var(--custom-theme-base-color-hsl)/0.0784313725490196) var(--custom-theme-base-color-amount));
+        --background-feedback-mod-info: color-mix(in oklab,hsl(var(--opacity-blue-8-hsl)/0.0784313725490196) 100%,hsl(var(--custom-theme-base-color-hsl)/0.0784313725490196) var(--custom-theme-base-color-amount));
+        --background-feedback-mod-positive: color-mix(in oklab,hsl(var(--opacity-green-8-hsl)/0.0784313725490196) 100%,hsl(var(--custom-theme-base-color-hsl)/0.0784313725490196) var(--custom-theme-base-color-amount));
+        --background-feedback-mod-warning: color-mix(in oklab,hsl(var(--opacity-yellow-8-hsl)/0.0784313725490196) 100%,hsl(var(--custom-theme-base-color-hsl)/0.0784313725490196) var(--custom-theme-base-color-amount));
+        --background-scrim: color-mix(in oklab,hsl(var(--opacity-black-72-hsl)/0.7215686274509804) 100%,hsl(var(--custom-theme-base-color-hsl)/0.7215686274509804) var(--custom-theme-base-color-amount));
+        --background-scrim-lightbox: color-mix(in oklab,hsl(var(--opacity-black-92-hsl)/0.9215686274509803) 100%,hsl(var(--custom-theme-base-color-hsl)/0.9215686274509803) var(--custom-theme-base-color-amount));
+        --background-secondary-alt: color-mix(in oklab,var(--plum-17) 100%,var(--custom-theme-base-color) var(--custom-theme-base-color-amount));
+        --background-surface-high: color-mix(in oklab,var(--neutral-96) 100%,var(--custom-theme-base-color) var(--custom-theme-base-color-amount));
+        --background-surface-higher: color-mix(in oklab,var(--neutral-92) 100%,var(--custom-theme-base-color) var(--custom-theme-base-color-amount));
+        --background-surface-highest: color-mix(in oklab,var(--neutral-88) 100%,var(--custom-theme-base-color) var(--custom-theme-base-color-amount));
+        --background-tile-gradient-pink-end: color-mix(in oklab,hsl(var(--illo-pink-70-hsl)/0.3) 100%,hsl(var(--custom-theme-base-color-hsl)/0.3) var(--custom-theme-base-color-amount));
+        --background-tile-gradient-pink-start: color-mix(in oklab,hsl(var(--illo-pink-50-hsl)/0.3) 100%,hsl(var(--custom-theme-base-color-hsl)/0.3) var(--custom-theme-base-color-amount));
+        --bg-surface-raised: color-mix(in oklab,var(--plum-23) 100%,var(--custom-theme-base-color) var(--custom-theme-base-color-amount));
+        --border-feedback-critical: color-mix(in oklab,var(--red-new-37) 100%,var(--custom-theme-base-color) var(--custom-theme-border-color-amount,var(--custom-theme-base-color-amount)));
+        --border-feedback-info: color-mix(in oklab,var(--blue-new-39) 100%,var(--custom-theme-base-color) var(--custom-theme-border-color-amount,var(--custom-theme-base-color-amount)));
+        --border-feedback-positive: color-mix(in oklab,var(--green-new-39) 100%,var(--custom-theme-base-color) var(--custom-theme-border-color-amount,var(--custom-theme-base-color-amount)));
+        --border-feedback-warning: color-mix(in oklab,var(--yellow-new-59) 100%,var(--custom-theme-base-color) var(--custom-theme-border-color-amount,var(--custom-theme-base-color-amount)));
+        --border-focus: color-mix(in oklab,var(--blue-new-30) 100%,var(--custom-theme-base-color) var(--custom-theme-border-color-amount,var(--custom-theme-base-color-amount)));
+        --border-muted: color-mix(in oklab,hsl(var(--opacity-16-hsl)/0.1607843137254902) 100%,hsl(var(--custom-theme-base-color-hsl)/0.1607843137254902) var(--custom-theme-border-color-amount,var(--custom-theme-base-color-amount)));
+        --border-normal: color-mix(in oklab,hsl(var(--opacity-24-hsl)/0.23921568627450981) 100%,hsl(var(--custom-theme-base-color-hsl)/0.23921568627450981) var(--custom-theme-border-color-amount,var(--custom-theme-base-color-amount)));
+        --border-strong: color-mix(in oklab,hsl(var(--opacity-44-hsl)/0.4392156862745098) 100%,hsl(var(--custom-theme-base-color-hsl)/0.4392156862745098) var(--custom-theme-border-color-amount,var(--custom-theme-base-color-amount)));
+        --border-subtle: color-mix(in oklab,hsl(var(--opacity-20-hsl)/0.2) 100%,hsl(var(--custom-theme-base-color-hsl)/0.2) var(--custom-theme-border-color-amount,var(--custom-theme-base-color-amount)));
+        --card-background-default: color-mix(in oklab,var(--neutral-96) 100%,var(--custom-theme-base-color) var(--custom-theme-base-color-amount));
+        --card-border-default: color-mix(in oklab,hsl(var(--opacity-20-hsl)/0.2) 100%,hsl(var(--custom-theme-base-color-hsl)/0.2) var(--custom-theme-border-color-amount,var(--custom-theme-base-color-amount)));
+        --card-primary-pressed-bg: color-mix(in oklab,var(--plum-25) 100%,var(--custom-theme-base-color) var(--custom-theme-base-color-amount));
+        --card-secondary-bg: color-mix(in oklab,hsl(var(--opacity-12-hsl)/0.12156862745098039) 100%,hsl(var(--custom-theme-base-color-hsl)/0.12156862745098039) var(--custom-theme-base-color-amount));
+        --card-secondary-pressed-bg: color-mix(in oklab,var(--plum-26) 100%,var(--custom-theme-base-color) var(--custom-theme-base-color-amount));
+        --channel-background-default: color-mix(in oklab,var(--neutral-100) 100%,var(--custom-theme-base-color) var(--custom-theme-base-color-amount));
+        --channel-icon: color-mix(in oklab,var(--neutral-37) 100%,var(--custom-theme-text-color) var(--custom-theme-text-color-amount));
+        --channel-text-area-placeholder: color-mix(in oklab,var(--plum-11) 100%,var(--custom-theme-text-color) var(--custom-theme-text-color-amount));
+        --channels-default: color-mix(in oklab,var(--neutral-37) 100%,var(--custom-theme-text-color) var(--custom-theme-text-color-amount));
+        --channeltextarea-background: color-mix(in oklab,var(--plum-23) 100%,var(--custom-theme-base-color) var(--custom-theme-base-color-amount));
+        --chart-brand: color-mix(in oklab,var(--blurple-50) 100%,var(--custom-theme-base-color) var(--custom-theme-base-color-amount));
+        --chart-categorical-1: color-mix(in oklab,var(--blurple-50) 100%,var(--custom-theme-base-color) var(--custom-theme-base-color-amount));
+        --chart-categorical-10: color-mix(in oklab,var(--yellow-new-70) 100%,var(--custom-theme-base-color) var(--custom-theme-base-color-amount));
+        --chart-categorical-2: color-mix(in oklab,var(--illo-orange-30) 100%,var(--custom-theme-base-color) var(--custom-theme-base-color-amount));
+        --chart-categorical-3: color-mix(in oklab,var(--illo-purple-40) 100%,var(--custom-theme-base-color) var(--custom-theme-base-color-amount));
+        --chart-categorical-4: color-mix(in oklab,var(--teal-new-31) 100%,var(--custom-theme-base-color) var(--custom-theme-base-color-amount));
+        --chart-categorical-5: color-mix(in oklab,var(--green-new-30) 100%,var(--custom-theme-base-color) var(--custom-theme-base-color-amount));
+        --chart-categorical-6: color-mix(in oklab,var(--pink-58) 100%,var(--custom-theme-base-color) var(--custom-theme-base-color-amount));
+        --chart-categorical-7: color-mix(in oklab,var(--yellow-new-32) 100%,var(--custom-theme-base-color) var(--custom-theme-base-color-amount));
+        --chart-categorical-8: color-mix(in oklab,var(--red-new-45) 100%,var(--custom-theme-base-color) var(--custom-theme-base-color-amount));
+        --chart-categorical-9: color-mix(in oklab,var(--blue-new-70) 100%,var(--custom-theme-base-color) var(--custom-theme-base-color-amount));
+        --chart-mono-1: color-mix(in oklab,var(--blurple-15) 100%,var(--custom-theme-base-color) var(--custom-theme-base-color-amount));
+        --chart-mono-2: color-mix(in oklab,var(--blurple-30) 100%,var(--custom-theme-base-color) var(--custom-theme-base-color-amount));
+        --chart-mono-3: color-mix(in oklab,var(--blurple-50) 100%,var(--custom-theme-base-color) var(--custom-theme-base-color-amount));
+        --chart-mono-4: color-mix(in oklab,var(--blurple-63) 100%,var(--custom-theme-base-color) var(--custom-theme-base-color-amount));
+        --chart-mono-5: color-mix(in oklab,var(--blurple-75) 100%,var(--custom-theme-base-color) var(--custom-theme-base-color-amount));
+        --chart-mono-6: color-mix(in oklab,var(--blurple-85) 100%,var(--custom-theme-base-color) var(--custom-theme-base-color-amount));
+        --chart-mono-7: color-mix(in oklab,var(--blurple-95) 100%,var(--custom-theme-base-color) var(--custom-theme-base-color-amount));
+        --chart-mono-text-1: color-mix(in oklab,var(--neutral-85) 100%,var(--custom-theme-text-color) var(--custom-theme-text-color-amount));
+        --chart-mono-text-2: color-mix(in oklab,var(--neutral-100) 100%,var(--custom-theme-text-color) var(--custom-theme-text-color-amount));
+        --chart-mono-text-3: color-mix(in oklab,var(--neutral-1) 100%,var(--custom-theme-text-color) var(--custom-theme-text-color-amount));
+        --chart-mono-text-4: color-mix(in oklab,var(--neutral-1) 100%,var(--custom-theme-text-color) var(--custom-theme-text-color-amount));
+        --chart-mono-text-5: color-mix(in oklab,var(--neutral-4) 100%,var(--custom-theme-text-color) var(--custom-theme-text-color-amount));
+        --chart-mono-text-6: color-mix(in oklab,var(--neutral-13) 100%,var(--custom-theme-text-color) var(--custom-theme-text-color-amount));
+        --chart-mono-text-7: color-mix(in oklab,var(--neutral-18) 100%,var(--custom-theme-text-color) var(--custom-theme-text-color-amount));
+        --chart-negative: color-mix(in oklab,var(--red-new-50) 100%,var(--custom-theme-base-color) var(--custom-theme-base-color-amount));
+        --chart-neutral: color-mix(in oklab,var(--neutral-29) 100%,var(--custom-theme-base-color) var(--custom-theme-base-color-amount));
+        --chart-positive: color-mix(in oklab,var(--green-new-30) 100%,var(--custom-theme-base-color) var(--custom-theme-base-color-amount));
+        --chat-background: color-mix(in oklab,var(--black) 100%,var(--custom-theme-base-color) var(--custom-theme-base-color-amount));
+        --chat-background-default: color-mix(in oklab,var(--neutral-93) 100%,var(--custom-theme-base-color) var(--custom-theme-base-color-amount));
+        --chat-border: color-mix(in oklab,hsl(var(--opacity-20-hsl)/0.2) 100%,hsl(var(--custom-theme-base-color-hsl)/0.2) var(--custom-theme-border-color-amount,var(--custom-theme-base-color-amount)));
+        --chat-text-muted: color-mix(in oklab,var(--neutral-39) 100%,var(--custom-theme-text-color) var(--custom-theme-text-color-amount));
+        --content-inventory-media-seekbar-container: color-mix(in oklab,hsl(var(--plum-6-hsl)/0.24) 100%,hsl(var(--custom-theme-base-color-hsl)/0.24) var(--custom-theme-base-color-amount));
+        --content-inventory-overlay-text-primary: color-mix(in oklab,hsl(var(--white-hsl)/0.85) 100%,hsl(var(--custom-theme-base-color-hsl)/0.85) var(--custom-theme-text-color-amount));
+        --content-inventory-overlay-text-secondary: color-mix(in oklab,hsl(var(--white-hsl)/0.7) 100%,hsl(var(--custom-theme-base-color-hsl)/0.7) var(--custom-theme-text-color-amount));
+        --context-menu-backdrop-background: color-mix(in oklab,hsl(var(--black-hsl)/0.7) 100%,hsl(var(--custom-theme-base-color-hsl)/0.7) var(--custom-theme-base-color-amount));
+        --control-brand-foreground: color-mix(in oklab,var(--brand-360) 100%,var(--custom-theme-text-color) var(--custom-theme-text-color-amount));
+        --control-brand-foreground-new: color-mix(in oklab,var(--brand-360) 100%,var(--custom-theme-text-color) var(--custom-theme-text-color-amount));
+        --control-secondary-border-active: color-mix(in oklab,hsl(var(--opacity-16-hsl)/0.1607843137254902) 100%,hsl(var(--custom-theme-base-color-hsl)/0.1607843137254902) var(--custom-theme-border-color-amount,var(--custom-theme-base-color-amount)));
+        --control-secondary-border-default: color-mix(in oklab,hsl(var(--opacity-16-hsl)/0.1607843137254902) 100%,hsl(var(--custom-theme-base-color-hsl)/0.1607843137254902) var(--custom-theme-border-color-amount,var(--custom-theme-base-color-amount)));
+        --creator-revenue-icon-gradient-end: color-mix(in oklab,var(--teal-430) 100%,var(--custom-theme-text-color) var(--custom-theme-text-color-amount));
+        --creator-revenue-icon-gradient-start: color-mix(in oklab,var(--teal-360) 100%,var(--custom-theme-text-color) var(--custom-theme-text-color-amount));
+        --creator-revenue-info-box-background: color-mix(in oklab,hsl(var(--teal-430-hsl)/0.1) 100%,hsl(var(--custom-theme-base-color-hsl)/0.1) var(--custom-theme-base-color-amount));
+        --creator-revenue-info-box-border: color-mix(in oklab,var(--teal-400) 100%,var(--custom-theme-base-color) var(--custom-theme-border-color-amount,var(--custom-theme-base-color-amount)));
+        --creator-revenue-locked-channel-icon: color-mix(in oklab,var(--teal-345) 100%,var(--custom-theme-text-color) var(--custom-theme-text-color-amount));
+        --creator-revenue-progress-bar: color-mix(in oklab,var(--teal-400) 100%,var(--custom-theme-base-color) var(--custom-theme-base-color-amount));
+        --datepicker-range-background-default: color-mix(in oklab,hsl(var(--opacity-blurple-40-hsl)/0.4) 100%,hsl(var(--custom-theme-base-color-hsl)/0.4) var(--custom-theme-base-color-amount));
+        --datepicker-range-background-hover: color-mix(in oklab,hsl(var(--opacity-blurple-60-hsl)/0.6) 100%,hsl(var(--custom-theme-base-color-hsl)/0.6) var(--custom-theme-base-color-amount));
+        --embed-background: color-mix(in oklab,var(--neutral-96) 100%,var(--custom-theme-base-color) var(--custom-theme-base-color-amount));
+        --embed-background-alternate: color-mix(in oklab,var(--neutral-96) 100%,var(--custom-theme-base-color) var(--custom-theme-base-color-amount));
+        --experimental-avatar-embed-bg: color-mix(in oklab,hsl(var(--opacity-black-52-hsl)/0.5215686274509804) 100%,hsl(var(--custom-theme-base-color-hsl)/0.5215686274509804) var(--custom-theme-base-color-amount));
+        --expressive-gradient-blue-end: color-mix(in oklab,hsl(var(--illo-blue-60-hsl)/0.25) 100%,hsl(var(--custom-theme-base-color-hsl)/0.25) var(--custom-theme-base-color-amount));
+        --expressive-gradient-blue-start: color-mix(in oklab,hsl(var(--illo-blue-40-hsl)/0.25) 100%,hsl(var(--custom-theme-base-color-hsl)/0.25) var(--custom-theme-base-color-amount));
+        --expressive-gradient-green-end: color-mix(in oklab,hsl(var(--illo-green-70-hsl)/0.25) 100%,hsl(var(--custom-theme-base-color-hsl)/0.25) var(--custom-theme-base-color-amount));
+        --expressive-gradient-green-start: color-mix(in oklab,hsl(var(--illo-green-50-hsl)/0.25) 100%,hsl(var(--custom-theme-base-color-hsl)/0.25) var(--custom-theme-base-color-amount));
+        --expressive-gradient-nitro-green-end: color-mix(in oklab,hsl(var(--illo-nitro-blue-hsl)/0.3) 100%,hsl(var(--custom-theme-base-color-hsl)/0.3) var(--custom-theme-base-color-amount));
+        --expressive-gradient-nitro-green-start: color-mix(in oklab,hsl(var(--illo-green-50-hsl)/0.3) 100%,hsl(var(--custom-theme-base-color-hsl)/0.3) var(--custom-theme-base-color-amount));
+        --expressive-gradient-nitro-pink-end: color-mix(in oklab,hsl(var(--illo-nitro-blue-hsl)/0.3) 100%,hsl(var(--custom-theme-base-color-hsl)/0.3) var(--custom-theme-base-color-amount));
+        --expressive-gradient-nitro-pink-start: color-mix(in oklab,hsl(var(--illo-pink-60-hsl)/0.3) 100%,hsl(var(--custom-theme-base-color-hsl)/0.3) var(--custom-theme-base-color-amount));
+        --expressive-gradient-pink-end: color-mix(in oklab,hsl(var(--illo-pink-70-hsl)/0.25) 100%,hsl(var(--custom-theme-base-color-hsl)/0.25) var(--custom-theme-base-color-amount));
+        --expressive-gradient-pink-start: color-mix(in oklab,hsl(var(--illo-pink-50-hsl)/0.25) 100%,hsl(var(--custom-theme-base-color-hsl)/0.25) var(--custom-theme-base-color-amount));
+        --expressive-gradient-purple-end: color-mix(in oklab,hsl(var(--illo-purple-60-hsl)/0.25) 100%,hsl(var(--custom-theme-base-color-hsl)/0.25) var(--custom-theme-base-color-amount));
+        --expressive-gradient-purple-start: color-mix(in oklab,hsl(var(--illo-purple-40-hsl)/0.25) 100%,hsl(var(--custom-theme-base-color-hsl)/0.25) var(--custom-theme-base-color-amount));
+        --expressive-gradient-tenure-badge-bronze-end: color-mix(in oklab,hsl(var(--illo-orange-70-hsl)/0.3) 100%,hsl(var(--custom-theme-base-color-hsl)/0.3) var(--custom-theme-base-color-amount));
+        --expressive-gradient-tenure-badge-bronze-start: color-mix(in oklab,hsl(var(--illo-orange-30-hsl)/0.3) 100%,hsl(var(--custom-theme-base-color-hsl)/0.3) var(--custom-theme-base-color-amount));
+        --expressive-gradient-tenure-badge-diamond-end: color-mix(in oklab,hsl(var(--illo-purple-50-hsl)/0.3) 100%,hsl(var(--custom-theme-base-color-hsl)/0.3) var(--custom-theme-base-color-amount));
+        --expressive-gradient-tenure-badge-diamond-start: color-mix(in oklab,hsl(var(--illo-purple-40-hsl)/0.3) 100%,hsl(var(--custom-theme-base-color-hsl)/0.3) var(--custom-theme-base-color-amount));
+        --expressive-gradient-tenure-badge-emerald-end: color-mix(in oklab,hsl(var(--illo-green-60-hsl)/0.3) 100%,hsl(var(--custom-theme-base-color-hsl)/0.3) var(--custom-theme-base-color-amount));
+        --expressive-gradient-tenure-badge-emerald-start: color-mix(in oklab,hsl(var(--illo-green-40-hsl)/0.3) 100%,hsl(var(--custom-theme-base-color-hsl)/0.3) var(--custom-theme-base-color-amount));
+        --expressive-gradient-tenure-badge-gold-end: color-mix(in oklab,hsl(var(--yellow-new-41-hsl)/0.3) 100%,hsl(var(--custom-theme-base-color-hsl)/0.3) var(--custom-theme-base-color-amount));
+        --expressive-gradient-tenure-badge-gold-start: color-mix(in oklab,hsl(var(--illo-yellow-50-hsl)/0.3) 100%,hsl(var(--custom-theme-base-color-hsl)/0.3) var(--custom-theme-base-color-amount));
+        --expressive-gradient-tenure-badge-opal-end: color-mix(in oklab,hsl(var(--blue-new-50-hsl)/0.3) 100%,hsl(var(--custom-theme-base-color-hsl)/0.3) var(--custom-theme-base-color-amount));
+        --expressive-gradient-tenure-badge-opal-start: color-mix(in oklab,hsl(var(--teal-new-30-hsl)/0.3) 100%,hsl(var(--custom-theme-base-color-hsl)/0.3) var(--custom-theme-base-color-amount));
+        --expressive-gradient-tenure-badge-platinum-end: color-mix(in oklab,hsl(var(--teal-new-60-hsl)/0.3) 100%,hsl(var(--custom-theme-base-color-hsl)/0.3) var(--custom-theme-base-color-amount));
+        --expressive-gradient-tenure-badge-platinum-start: color-mix(in oklab,hsl(var(--teal-new-20-hsl)/0.3) 100%,hsl(var(--custom-theme-base-color-hsl)/0.3) var(--custom-theme-base-color-amount));
+        --expressive-gradient-tenure-badge-ruby-end: color-mix(in oklab,hsl(var(--red-new-80-hsl)/0.3) 100%,hsl(var(--custom-theme-base-color-hsl)/0.3) var(--custom-theme-base-color-amount));
+        --expressive-gradient-tenure-badge-ruby-start: color-mix(in oklab,hsl(var(--red-new-44-hsl)/0.3) 100%,hsl(var(--custom-theme-base-color-hsl)/0.3) var(--custom-theme-base-color-amount));
+        --expressive-gradient-tenure-badge-silver-end: color-mix(in oklab,hsl(var(--neutral-58-hsl)/0.3) 100%,hsl(var(--custom-theme-base-color-hsl)/0.3) var(--custom-theme-base-color-amount));
+        --expressive-gradient-tenure-badge-silver-start: color-mix(in oklab,hsl(var(--neutral-12-hsl)/0.3) 100%,hsl(var(--custom-theme-base-color-hsl)/0.3) var(--custom-theme-base-color-amount));
+        --global-banner-nitro-icon: color-mix(in oklab,var(--neutral-1) 100%,var(--custom-theme-text-color) var(--custom-theme-text-color-amount));
+        --gradient-progress-pill-background: color-mix(in oklab,var(--neutral-66) 100%,var(--custom-theme-base-color) var(--custom-theme-base-color-amount));
+        --guild-profile-banner-background-default: color-mix(in oklab,var(--neutral-100) 100%,var(--custom-theme-base-color) var(--custom-theme-base-color-amount));
+        --home-background: color-mix(in oklab,var(--plum-18) 100%,var(--custom-theme-base-color) var(--custom-theme-base-color-amount));
+        --icon-brand: color-mix(in oklab,var(--blurple-45) 100%,var(--custom-theme-text-color) var(--custom-theme-text-color-amount));
+        --icon-default: color-mix(in oklab,var(--neutral-12) 100%,var(--custom-theme-text-color) var(--custom-theme-text-color-amount));
+        --icon-feedback-critical: color-mix(in oklab,var(--red-new-37) 100%,var(--custom-theme-text-color) var(--custom-theme-text-color-amount));
+        --icon-feedback-info: color-mix(in oklab,var(--blue-new-39) 100%,var(--custom-theme-text-color) var(--custom-theme-text-color-amount));
+        --icon-feedback-positive: color-mix(in oklab,var(--green-new-39) 100%,var(--custom-theme-text-color) var(--custom-theme-text-color-amount));
+        --icon-feedback-warning: color-mix(in oklab,var(--yellow-new-59) 100%,var(--custom-theme-text-color) var(--custom-theme-text-color-amount));
+        --icon-invert: color-mix(in oklab,var(--neutral-71) 100%,var(--custom-theme-text-color) var(--custom-theme-text-color-amount));
+        --icon-link: color-mix(in oklab,var(--blue-new-45) 100%,var(--custom-theme-text-color) var(--custom-theme-text-color-amount));
+        --icon-muted: color-mix(in oklab,var(--neutral-35) 100%,var(--custom-theme-text-color) var(--custom-theme-text-color-amount));
+        --icon-overlay-dark: color-mix(in oklab,var(--neutral-100) 100%,var(--custom-theme-text-color) var(--custom-theme-text-color-amount));
+        --icon-overlay-light: color-mix(in oklab,var(--neutral-1) 100%,var(--custom-theme-text-color) var(--custom-theme-text-color-amount));
+        --icon-status-dnd: color-mix(in oklab,var(--red-new-45) 100%,var(--custom-theme-text-color) var(--custom-theme-text-color-amount));
+        --icon-status-idle: color-mix(in oklab,var(--yellow-new-22) 100%,var(--custom-theme-text-color) var(--custom-theme-text-color-amount));
+        --icon-status-offline: color-mix(in oklab,var(--neutral-27) 100%,var(--custom-theme-text-color) var(--custom-theme-text-color-amount));
+        --icon-status-online: color-mix(in oklab,var(--green-new-40) 100%,var(--custom-theme-text-color) var(--custom-theme-text-color-amount));
+        --icon-strong: color-mix(in oklab,var(--neutral-10) 100%,var(--custom-theme-text-color) var(--custom-theme-text-color-amount));
+        --icon-subtle: color-mix(in oklab,var(--neutral-29) 100%,var(--custom-theme-text-color) var(--custom-theme-text-color-amount));
+        --icon-transparent: color-mix(in oklab,hsl(var(--transparent-hsl)/0) 100%,hsl(var(--custom-theme-base-color-hsl)/0) var(--custom-theme-text-color-amount));
+        --icon-voice-connected: color-mix(in oklab,var(--green-new-40) 100%,var(--custom-theme-text-color) var(--custom-theme-text-color-amount));
+        --icon-voice-disconnected: color-mix(in oklab,var(--red-new-37) 100%,var(--custom-theme-text-color) var(--custom-theme-text-color-amount));
+        --icon-voice-speaking: color-mix(in oklab,var(--green-new-40) 100%,var(--custom-theme-text-color) var(--custom-theme-text-color-amount));
+        --inlinenotice-border-critical: color-mix(in oklab,hsl(var(--opacity-red-60-hsl)/0.6) 100%,hsl(var(--custom-theme-base-color-hsl)/0.6) var(--custom-theme-border-color-amount,var(--custom-theme-base-color-amount)));
+        --inlinenotice-border-info: color-mix(in oklab,hsl(var(--opacity-blue-60-hsl)/0.6) 100%,hsl(var(--custom-theme-base-color-hsl)/0.6) var(--custom-theme-border-color-amount,var(--custom-theme-base-color-amount)));
+        --inlinenotice-border-positive: color-mix(in oklab,hsl(var(--opacity-green-60-hsl)/0.6) 100%,hsl(var(--custom-theme-base-color-hsl)/0.6) var(--custom-theme-border-color-amount,var(--custom-theme-base-color-amount)));
+        --inlinenotice-border-warning: color-mix(in oklab,hsl(var(--opacity-yellow-72-hsl)/0.7215686274509804) 100%,hsl(var(--custom-theme-base-color-hsl)/0.7215686274509804) var(--custom-theme-border-color-amount,var(--custom-theme-base-color-amount)));
+        --input-background-default: color-mix(in oklab,hsl(var(--opacity-black-12-hsl)/0.12156862745098039) 100%,hsl(var(--custom-theme-base-color-hsl)/0.12156862745098039) var(--custom-theme-base-color-amount));
+        --input-background-error-default: color-mix(in oklab,hsl(var(--opacity-red-4-hsl)/0.0392156862745098) 100%,hsl(var(--custom-theme-base-color-hsl)/0.0392156862745098) var(--custom-theme-base-color-amount));
+        --input-border-active: color-mix(in oklab,var(--blurple-50) 100%,var(--custom-theme-base-color) var(--custom-theme-border-color-amount,var(--custom-theme-base-color-amount)));
+        --input-border-default: color-mix(in oklab,hsl(var(--opacity-24-hsl)/0.23921568627450981) 100%,hsl(var(--custom-theme-base-color-hsl)/0.23921568627450981) var(--custom-theme-border-color-amount,var(--custom-theme-base-color-amount)));
+        --input-border-error-default: color-mix(in oklab,var(--red-new-37) 100%,var(--custom-theme-base-color) var(--custom-theme-border-color-amount,var(--custom-theme-base-color-amount)));
+        --input-border-hover: color-mix(in oklab,hsl(var(--opacity-24-hsl)/0.23921568627450981) 100%,hsl(var(--custom-theme-base-color-hsl)/0.23921568627450981) var(--custom-theme-border-color-amount,var(--custom-theme-base-color-amount)));
+        --input-border-readonly: color-mix(in oklab,hsl(var(--opacity-white-12-hsl)/0.12156862745098039) 100%,hsl(var(--custom-theme-base-color-hsl)/0.12156862745098039) var(--custom-theme-border-color-amount,var(--custom-theme-base-color-amount)));
+        --input-icon-default: color-mix(in oklab,var(--neutral-29) 100%,var(--custom-theme-text-color) var(--custom-theme-text-color-amount));
+        --input-placeholder-text-default: color-mix(in oklab,var(--neutral-36) 100%,var(--custom-theme-text-color) var(--custom-theme-text-color-amount));
+        --input-text-default: color-mix(in oklab,var(--neutral-12) 100%,var(--custom-theme-text-color) var(--custom-theme-text-color-amount));
+        --input-text-error-default: color-mix(in oklab,var(--neutral-12) 100%,var(--custom-theme-text-color) var(--custom-theme-text-color-amount));
+        --interactive-accent-background-active: color-mix(in oklab,var(--blurple-65) 100%,var(--custom-theme-base-color) var(--custom-theme-base-color-amount));
+        --interactive-accent-background-default: color-mix(in oklab,hsl(var(--opacity-12-hsl)/0.12156862745098039) 100%,hsl(var(--custom-theme-base-color-hsl)/0.12156862745098039) var(--custom-theme-base-color-amount));
+        --interactive-accent-background-hover: color-mix(in oklab,var(--blurple-50) 100%,var(--custom-theme-base-color) var(--custom-theme-base-color-amount));
+        --interactive-accent-background-selected: color-mix(in oklab,var(--blurple-50) 100%,var(--custom-theme-base-color) var(--custom-theme-base-color-amount));
+        --interactive-background-active: color-mix(in oklab,hsl(var(--opacity-20-hsl)/0.2) 100%,hsl(var(--custom-theme-base-color-hsl)/0.2) var(--custom-theme-base-color-amount));
+        --interactive-background-default: color-mix(in oklab,hsl(var(--opacity-8-hsl)/0.0784313725490196) 100%,hsl(var(--custom-theme-base-color-hsl)/0.0784313725490196) var(--custom-theme-base-color-amount));
+        --interactive-background-hover: color-mix(in oklab,hsl(var(--opacity-12-hsl)/0.12156862745098039) 100%,hsl(var(--custom-theme-base-color-hsl)/0.12156862745098039) var(--custom-theme-base-color-amount));
+        --interactive-background-selected: color-mix(in oklab,hsl(var(--opacity-24-hsl)/0.23921568627450981) 100%,hsl(var(--custom-theme-base-color-hsl)/0.23921568627450981) var(--custom-theme-base-color-amount));
+        --interactive-icon-active: color-mix(in oklab,var(--neutral-10) 100%,var(--custom-theme-text-color) var(--custom-theme-text-color-amount));
+        --interactive-icon-default: color-mix(in oklab,var(--neutral-29) 100%,var(--custom-theme-text-color) var(--custom-theme-text-color-amount));
+        --interactive-icon-hover: color-mix(in oklab,var(--neutral-10) 100%,var(--custom-theme-text-color) var(--custom-theme-text-color-amount));
+        --interactive-muted: color-mix(in oklab,var(--plum-13) 100%,var(--custom-theme-text-color) var(--custom-theme-text-color-amount));
+        --interactive-text-active: color-mix(in oklab,var(--neutral-10) 100%,var(--custom-theme-text-color) var(--custom-theme-text-color-amount));
+        --interactive-text-default: color-mix(in oklab,var(--neutral-29) 100%,var(--custom-theme-text-color) var(--custom-theme-text-color-amount));
+        --interactive-text-hover: color-mix(in oklab,var(--neutral-10) 100%,var(--custom-theme-text-color) var(--custom-theme-text-color-amount));
+        --keyword-highlight-background: color-mix(in oklab,hsl(var(--opacity-24-hsl)/0.23921568627450981) 100%,hsl(var(--custom-theme-base-color-hsl)/0.23921568627450981) var(--custom-theme-base-color-amount));
+        --logo-primary: color-mix(in oklab,var(--white) 100%,var(--custom-theme-text-color) var(--custom-theme-text-color-amount));
+        --mention-background: color-mix(in oklab,hsl(var(--opacity-blurple-24-hsl)/0.23921568627450981) 100%,hsl(var(--custom-theme-base-color-hsl)/0.23921568627450981) var(--custom-theme-base-color-amount));
+        --mention-foreground: color-mix(in oklab,var(--blurple-29) 100%,var(--custom-theme-text-color) var(--custom-theme-text-color-amount));
+        --message-automod-background-default: color-mix(in oklab,hsl(var(--red-345-hsl)/0.08) 100%,hsl(var(--custom-theme-base-color-hsl)/0.08) var(--custom-theme-base-color-amount));
+        --message-automod-background-hover: color-mix(in oklab,hsl(var(--red-400-hsl)/0.1) 100%,hsl(var(--custom-theme-base-color-hsl)/0.1) var(--custom-theme-base-color-amount));
+        --message-background-hover: color-mix(in oklab,hsl(var(--opacity-12-hsl)/0.12156862745098039) 100%,hsl(var(--custom-theme-base-color-hsl)/0.12156862745098039) var(--custom-theme-base-color-amount));
+        --message-highlight-background-default: color-mix(in oklab,hsl(var(--opacity-blurple-16-hsl)/0.1607843137254902) 100%,hsl(var(--custom-theme-base-color-hsl)/0.1607843137254902) var(--custom-theme-base-color-amount));
+        --message-highlight-background-hover: color-mix(in oklab,hsl(var(--opacity-blurple-12-hsl)/0.12156862745098039) 100%,hsl(var(--custom-theme-base-color-hsl)/0.12156862745098039) var(--custom-theme-base-color-amount));
+        --message-mentioned-background-default: color-mix(in oklab,hsl(var(--opacity-yellow-8-hsl)/0.0784313725490196) 100%,hsl(var(--custom-theme-base-color-hsl)/0.0784313725490196) var(--custom-theme-base-color-amount));
+        --message-mentioned-background-hover: color-mix(in oklab,hsl(var(--opacity-yellow-4-hsl)/0.0392156862745098) 100%,hsl(var(--custom-theme-base-color-hsl)/0.0392156862745098) var(--custom-theme-base-color-amount));
+        --mobile-background-scrim-opaque: color-mix(in oklab,var(--plum-19) 100%,var(--custom-theme-base-color) var(--custom-theme-base-color-amount));
+        --mobile-expression-picker-background-default: color-mix(in oklab,var(--neutral-96) 100%,var(--custom-theme-base-color) var(--custom-theme-base-color-amount));
+        --mobile-guildbar-icon-default: color-mix(in oklab,var(--neutral-29) 100%,var(--custom-theme-text-color) var(--custom-theme-text-color-amount));
+        --mobile-searchbar-gradient-background: color-mix(in oklab,var(--neutral-100) 100%,var(--custom-theme-base-color) var(--custom-theme-base-color-amount));
+        --mobile-text-heading-primary: color-mix(in oklab,var(--neutral-10) 100%,var(--custom-theme-text-color) var(--custom-theme-text-color-amount));
+        --modal-background: color-mix(in oklab,var(--neutral-96) 100%,var(--custom-theme-base-color) var(--custom-theme-base-color-amount));
+        --modal-footer-background: color-mix(in oklab,var(--neutral-96) 100%,var(--custom-theme-base-color) var(--custom-theme-base-color-amount));
+        --navigator-header-tint: color-mix(in oklab,var(--white) 100%,var(--custom-theme-text-color) var(--custom-theme-text-color-amount));
+        --overlay-backdrop-lightbox: color-mix(in oklab,hsl(var(--opacity-black-92-hsl)/0.9215686274509803) 100%,hsl(var(--custom-theme-base-color-hsl)/0.9215686274509803) var(--custom-theme-base-color-amount));
+        --panel-bg: color-mix(in oklab,var(--neutral-100) 100%,var(--custom-theme-base-color) var(--custom-theme-base-color-amount));
+        --polls-normal-image-background: color-mix(in oklab,var(--primary-660) 100%,var(--custom-theme-base-color) var(--custom-theme-base-color-amount));
+        --polls-victor-fill: color-mix(in oklab,hsl(var(--green-360-hsl)/0.2) 100%,hsl(var(--custom-theme-base-color-hsl)/0.2) var(--custom-theme-base-color-amount));
+        --polls-voted-fill: color-mix(in oklab,hsl(var(--brand-500-hsl)/0.2) 100%,hsl(var(--custom-theme-base-color-hsl)/0.2) var(--custom-theme-base-color-amount));
+        --premium-nitro-pink-text: color-mix(in oklab,var(--pink-57) 100%,var(--custom-theme-text-color) var(--custom-theme-text-color-amount));
+        --profile-gradient-note-background: color-mix(in oklab,hsl(var(--black-hsl)/0.3) 100%,hsl(var(--custom-theme-base-color-hsl)/0.3) var(--custom-theme-base-color-amount));
+        --profile-gradient-overlay: color-mix(in oklab,hsl(var(--black-hsl)/0.6) 100%,hsl(var(--custom-theme-base-color-hsl)/0.6) var(--custom-theme-base-color-amount));
+        --profile-gradient-overlay-synced-with-user-theme: color-mix(in oklab,hsl(var(--black-hsl)/0.8) 100%,hsl(var(--custom-theme-base-color-hsl)/0.8) var(--custom-theme-base-color-amount));
+        --profile-gradient-role-pill-background: color-mix(in oklab,hsl(var(--primary-660-hsl)/0.5) 100%,hsl(var(--custom-theme-base-color-hsl)/0.5) var(--custom-theme-base-color-amount));
+        --profile-gradient-role-pill-border: color-mix(in oklab,hsl(var(--white-hsl)/0.2) 100%,hsl(var(--custom-theme-base-color-hsl)/0.2) var(--custom-theme-border-color-amount,var(--custom-theme-base-color-amount)));
+        --profile-gradient-section-box: color-mix(in oklab,hsl(var(--black-hsl)/0.45) 100%,hsl(var(--custom-theme-base-color-hsl)/0.45) var(--custom-theme-base-color-amount));
+        --progressbar-indicator-background: color-mix(in oklab,var(--blurple-50) 100%,var(--custom-theme-base-color) var(--custom-theme-base-color-amount));
+        --progressbar-track-background: color-mix(in oklab,hsl(var(--opacity-24-hsl)/0.23921568627450981) 100%,hsl(var(--custom-theme-base-color-hsl)/0.23921568627450981) var(--custom-theme-base-color-amount));
+        --reaction-background-active: color-mix(in oklab,hsl(var(--opacity-24-hsl)/0.23921568627450981) 100%,hsl(var(--custom-theme-base-color-hsl)/0.23921568627450981) var(--custom-theme-base-color-amount));
+        --reaction-background-default: color-mix(in oklab,hsl(var(--opacity-12-hsl)/0.12156862745098039) 100%,hsl(var(--custom-theme-base-color-hsl)/0.12156862745098039) var(--custom-theme-base-color-amount));
+        --reaction-background-hover: color-mix(in oklab,hsl(var(--opacity-20-hsl)/0.2) 100%,hsl(var(--custom-theme-base-color-hsl)/0.2) var(--custom-theme-base-color-amount));
+        --reaction-background-reacted-default: color-mix(in oklab,hsl(var(--opacity-blurple-24-hsl)/0.23921568627450981) 100%,hsl(var(--custom-theme-base-color-hsl)/0.23921568627450981) var(--custom-theme-base-color-amount));
+        --reaction-background-reacted-hover: color-mix(in oklab,hsl(var(--opacity-blurple-24-hsl)/0.23921568627450981) 100%,hsl(var(--custom-theme-base-color-hsl)/0.23921568627450981) var(--custom-theme-base-color-amount));
+        --reaction-border-active: color-mix(in oklab,hsl(var(--opacity-44-hsl)/0.4392156862745098) 100%,hsl(var(--custom-theme-base-color-hsl)/0.4392156862745098) var(--custom-theme-border-color-amount,var(--custom-theme-base-color-amount)));
+        --reaction-border-default: color-mix(in oklab,hsl(var(--opacity-20-hsl)/0.2) 100%,hsl(var(--custom-theme-base-color-hsl)/0.2) var(--custom-theme-border-color-amount,var(--custom-theme-base-color-amount)));
+        --reaction-border-hover: color-mix(in oklab,hsl(var(--opacity-16-hsl)/0.1607843137254902) 100%,hsl(var(--custom-theme-base-color-hsl)/0.1607843137254902) var(--custom-theme-border-color-amount,var(--custom-theme-base-color-amount)));
+        --reaction-border-reacted-default: color-mix(in oklab,var(--blurple-50) 100%,var(--custom-theme-base-color) var(--custom-theme-border-color-amount,var(--custom-theme-base-color-amount)));
+        --reaction-text-active: color-mix(in oklab,var(--neutral-10) 100%,var(--custom-theme-text-color) var(--custom-theme-text-color-amount));
+        --reaction-text-default: color-mix(in oklab,var(--neutral-29) 100%,var(--custom-theme-text-color) var(--custom-theme-text-color-amount));
+        --reaction-text-hover: color-mix(in oklab,var(--neutral-10) 100%,var(--custom-theme-text-color) var(--custom-theme-text-color-amount));
+        --reaction-text-reacted-default: color-mix(in oklab,var(--blurple-24) 100%,var(--custom-theme-text-color) var(--custom-theme-text-color-amount));
+        --redesign-button-premium-primary-pink-for-gradient: color-mix(in oklab,var(--premium-tier-2-pink-for-gradients) 100%,var(--custom-theme-base-color) var(--custom-theme-base-color-amount));
+        --redesign-button-premium-primary-pressed-background: color-mix(in oklab,hsl(var(--black-hsl)/0.1) 100%,hsl(var(--custom-theme-base-color-hsl)/0.1) var(--custom-theme-base-color-amount));
+        --redesign-button-premium-primary-purple-for-gradient: color-mix(in oklab,var(--premium-tier-2-purple-for-gradients) 100%,var(--custom-theme-base-color) var(--custom-theme-base-color-amount));
+        --redesign-button-premium-primary-purple-for-gradient-2: color-mix(in oklab,var(--premium-tier-2-purple-for-gradients-2) 100%,var(--custom-theme-base-color) var(--custom-theme-base-color-amount));
+        --redesign-button-tertiary-background: color-mix(in oklab,hsl(var(--opacity-1-hsl)/0.000196078431372549) 100%,hsl(var(--custom-theme-base-color-hsl)/0.000196078431372549) var(--custom-theme-base-color-amount));
+        --redesign-button-tertiary-pressed-background: color-mix(in oklab,hsl(var(--opacity-24-hsl)/0.23921568627450981) 100%,hsl(var(--custom-theme-base-color-hsl)/0.23921568627450981) var(--custom-theme-base-color-amount));
+        --redesign-button-tertiary-pressed-text: color-mix(in oklab,var(--plum-6) 100%,var(--custom-theme-text-color) var(--custom-theme-text-color-amount));
+        --redesign-button-tertiary-text: color-mix(in oklab,var(--neutral-12) 100%,var(--custom-theme-text-color) var(--custom-theme-text-color-amount));
+        --scrollbar-auto-scrollbar-color-thumb: color-mix(in oklab,var(--neutral-47) 100%,var(--custom-theme-base-color) var(--custom-theme-base-color-amount));
+        --scrollbar-auto-scrollbar-color-track: color-mix(in oklab,var(--neutral-100) 100%,var(--custom-theme-base-color) var(--custom-theme-base-color-amount));
+        --scrollbar-auto-thumb: color-mix(in oklab,var(--neutral-47) 100%,var(--custom-theme-base-color) var(--custom-theme-base-color-amount));
+        --scrollbar-auto-track: color-mix(in oklab,hsl(var(--transparent-hsl)/0) 100%,hsl(var(--custom-theme-base-color-hsl)/0) var(--custom-theme-base-color-amount));
+        --scrollbar-thin-thumb: color-mix(in oklab,var(--neutral-47) 100%,var(--custom-theme-base-color) var(--custom-theme-base-color-amount));
+        --scrollbar-thin-track: color-mix(in oklab,hsl(var(--black-hsl)/0) 100%,hsl(var(--custom-theme-base-color-hsl)/0) var(--custom-theme-base-color-amount));
+        --slider-track-background: color-mix(in oklab,var(--neutral-65) 100%,var(--custom-theme-base-color) var(--custom-theme-base-color-amount));
+        --spine-default: color-mix(in oklab,var(--neutral-65) 100%,var(--custom-theme-text-color) var(--custom-theme-text-color-amount));
+        --spoiler-hidden-background: color-mix(in oklab,var(--neutral-47) 100%,var(--custom-theme-base-color) var(--custom-theme-base-color-amount));
+        --spoiler-hidden-background-hover: color-mix(in oklab,var(--neutral-38) 100%,var(--custom-theme-base-color) var(--custom-theme-base-color-amount));
+        --spoiler-revealed-background: color-mix(in oklab,hsl(var(--plum-11-hsl)/0.16) 100%,hsl(var(--custom-theme-base-color-hsl)/0.16) var(--custom-theme-base-color-amount));
+        --steam-review-text-mixed: color-mix(in oklab,var(--yellow-new-57) 100%,var(--custom-theme-text-color) var(--custom-theme-text-color-amount));
+        --steam-review-text-negative: color-mix(in oklab,var(--red-new-42) 100%,var(--custom-theme-text-color) var(--custom-theme-text-color-amount));
+        --steam-review-text-positive: color-mix(in oklab,var(--blue-new-45) 100%,var(--custom-theme-text-color) var(--custom-theme-text-color-amount));
+        --tabs-indicator-default: color-mix(in oklab,var(--blurple-45) 100%,var(--custom-theme-base-color) var(--custom-theme-base-color-amount));
+        --tabs-indicator-overlay: color-mix(in oklab,var(--neutral-10) 100%,var(--custom-theme-base-color) var(--custom-theme-base-color-amount));
+        --text-brand: color-mix(in oklab,var(--blurple-45) 100%,var(--custom-theme-text-color) var(--custom-theme-text-color-amount));
+        --text-code: color-mix(in oklab,var(--neutral-15) 100%,var(--custom-theme-text-color) var(--custom-theme-text-color-amount));
+        --text-code-addition: color-mix(in oklab,var(--green-new-32) 100%,var(--custom-theme-text-color) var(--custom-theme-text-color-amount));
+        --text-code-attribute: color-mix(in oklab,var(--blue-new-33) 100%,var(--custom-theme-text-color) var(--custom-theme-text-color-amount));
+        --text-code-builtin: color-mix(in oklab,var(--yellow-new-56) 100%,var(--custom-theme-text-color) var(--custom-theme-text-color-amount));
+        --text-code-bullet: color-mix(in oklab,var(--blue-new-33) 100%,var(--custom-theme-text-color) var(--custom-theme-text-color-amount));
+        --text-code-comment: color-mix(in oklab,var(--neutral-33) 100%,var(--custom-theme-text-color) var(--custom-theme-text-color-amount));
+        --text-code-decorator: color-mix(in oklab,var(--yellow-new-56) 100%,var(--custom-theme-text-color) var(--custom-theme-text-color-amount));
+        --text-code-deletion: color-mix(in oklab,var(--red-new-30) 100%,var(--custom-theme-text-color) var(--custom-theme-text-color-amount));
+        --text-code-error: color-mix(in oklab,var(--red-new-30) 100%,var(--custom-theme-text-color) var(--custom-theme-text-color-amount));
+        --text-code-escape: color-mix(in oklab,var(--pink-46) 100%,var(--custom-theme-text-color) var(--custom-theme-text-color-amount));
+        --text-code-keyword: color-mix(in oklab,var(--red-new-30) 100%,var(--custom-theme-text-color) var(--custom-theme-text-color-amount));
+        --text-code-link: color-mix(in oklab,var(--blue-new-33) 100%,var(--custom-theme-text-color) var(--custom-theme-text-color-amount));
+        --text-code-namespace: color-mix(in oklab,var(--blue-new-33) 100%,var(--custom-theme-text-color) var(--custom-theme-text-color-amount));
+        --text-code-number: color-mix(in oklab,var(--orange-new-31) 100%,var(--custom-theme-text-color) var(--custom-theme-text-color-amount));
+        --text-code-operator: color-mix(in oklab,var(--red-new-25) 100%,var(--custom-theme-text-color) var(--custom-theme-text-color-amount));
+        --text-code-property: color-mix(in oklab,var(--teal-new-34) 100%,var(--custom-theme-text-color) var(--custom-theme-text-color-amount));
+        --text-code-regexp: color-mix(in oklab,var(--green-new-33) 100%,var(--custom-theme-text-color) var(--custom-theme-text-color-amount));
+        --text-code-section: color-mix(in oklab,var(--red-new-30) 100%,var(--custom-theme-text-color) var(--custom-theme-text-color-amount));
+        --text-code-string: color-mix(in oklab,var(--green-new-33) 100%,var(--custom-theme-text-color) var(--custom-theme-text-color-amount));
+        --text-code-tag: color-mix(in oklab,var(--pink-46) 100%,var(--custom-theme-text-color) var(--custom-theme-text-color-amount));
+        --text-code-title: color-mix(in oklab,var(--blurple-33) 100%,var(--custom-theme-text-color) var(--custom-theme-text-color-amount));
+        --text-code-type: color-mix(in oklab,var(--pink-46) 100%,var(--custom-theme-text-color) var(--custom-theme-text-color-amount));
+        --text-code-variable: color-mix(in oklab,var(--neutral-15) 100%,var(--custom-theme-text-color) var(--custom-theme-text-color-amount));
+        --text-default: color-mix(in oklab,var(--neutral-12) 100%,var(--custom-theme-text-color) var(--custom-theme-text-color-amount));
+        --text-feedback-critical: color-mix(in oklab,var(--red-new-37) 100%,var(--custom-theme-text-color) var(--custom-theme-text-color-amount));
+        --text-feedback-info: color-mix(in oklab,var(--blue-new-39) 100%,var(--custom-theme-text-color) var(--custom-theme-text-color-amount));
+        --text-feedback-positive: color-mix(in oklab,var(--green-new-39) 100%,var(--custom-theme-text-color) var(--custom-theme-text-color-amount));
+        --text-feedback-warning: color-mix(in oklab,var(--yellow-new-59) 100%,var(--custom-theme-text-color) var(--custom-theme-text-color-amount));
+        --text-invert: color-mix(in oklab,var(--neutral-71) 100%,var(--custom-theme-text-color) var(--custom-theme-text-color-amount));
+        --text-link: color-mix(in oklab,var(--blue-new-45) 100%,var(--custom-theme-text-color) var(--custom-theme-text-color-amount));
+        --text-muted: color-mix(in oklab,var(--neutral-35) 100%,var(--custom-theme-text-color) var(--custom-theme-text-color-amount));
+        --text-status-dnd: color-mix(in oklab,var(--red-new-45) 100%,var(--custom-theme-text-color) var(--custom-theme-text-color-amount));
+        --text-status-idle: color-mix(in oklab,var(--yellow-new-22) 100%,var(--custom-theme-text-color) var(--custom-theme-text-color-amount));
+        --text-status-offline: color-mix(in oklab,var(--neutral-27) 100%,var(--custom-theme-text-color) var(--custom-theme-text-color-amount));
+        --text-status-online: color-mix(in oklab,var(--green-new-40) 100%,var(--custom-theme-text-color) var(--custom-theme-text-color-amount));
+        --text-strong: color-mix(in oklab,var(--neutral-10) 100%,var(--custom-theme-text-color) var(--custom-theme-text-color-amount));
+        --text-subtle: color-mix(in oklab,var(--neutral-29) 100%,var(--custom-theme-text-color) var(--custom-theme-text-color-amount));
+        --text-voice-connected: color-mix(in oklab,var(--green-new-40) 100%,var(--custom-theme-text-color) var(--custom-theme-text-color-amount));
+        --text-voice-disconnected: color-mix(in oklab,var(--red-new-37) 100%,var(--custom-theme-text-color) var(--custom-theme-text-color-amount));
+        --text-voice-speaking: color-mix(in oklab,var(--green-new-40) 100%,var(--custom-theme-text-color) var(--custom-theme-text-color-amount));
+        --textbox-markdown-syntax: color-mix(in oklab,var(--plum-9) 100%,var(--custom-theme-text-color) var(--custom-theme-text-color-amount));
+        --thread-channel-spine: color-mix(in oklab,var(--plum-13) 100%,var(--custom-theme-base-color) var(--custom-theme-border-color-amount,var(--custom-theme-base-color-amount)));
+        --togglebutton-background-selected: color-mix(in oklab,hsl(var(--opacity-blurple-16-hsl)/0.1607843137254902) 100%,hsl(var(--custom-theme-base-color-hsl)/0.1607843137254902) var(--custom-theme-base-color-amount));
+        --togglebutton-background-selected-active: color-mix(in oklab,hsl(var(--opacity-24-hsl)/0.23921568627450981) 100%,hsl(var(--custom-theme-base-color-hsl)/0.23921568627450981) var(--custom-theme-base-color-amount));
+        --togglebutton-background-selected-hover: color-mix(in oklab,hsl(var(--opacity-blurple-24-hsl)/0.23921568627450981) 100%,hsl(var(--custom-theme-base-color-hsl)/0.23921568627450981) var(--custom-theme-base-color-amount));
+        --togglebutton-border-active: color-mix(in oklab,hsl(var(--opacity-blurple-84-hsl)/0.8392156862745098) 100%,hsl(var(--custom-theme-base-color-hsl)/0.8392156862745098) var(--custom-theme-border-color-amount,var(--custom-theme-base-color-amount)));
+        --togglebutton-border-selected: color-mix(in oklab,var(--blurple-50) 100%,var(--custom-theme-base-color) var(--custom-theme-border-color-amount,var(--custom-theme-base-color-amount)));
+        --togglebutton-critical-background-selected: color-mix(in oklab,hsl(var(--opacity-red-12-hsl)/0.12156862745098039) 100%,hsl(var(--custom-theme-base-color-hsl)/0.12156862745098039) var(--custom-theme-base-color-amount));
+        --togglebutton-critical-background-selected-hover: color-mix(in oklab,hsl(var(--opacity-red-16-hsl)/0.1607843137254902) 100%,hsl(var(--custom-theme-base-color-hsl)/0.1607843137254902) var(--custom-theme-base-color-amount));
+        --togglebutton-critical-border-active: color-mix(in oklab,hsl(var(--opacity-red-32-hsl)/0.3215686274509804) 100%,hsl(var(--custom-theme-base-color-hsl)/0.3215686274509804) var(--custom-theme-border-color-amount,var(--custom-theme-base-color-amount)));
+        --togglebutton-critical-icon-active: color-mix(in oklab,var(--red-new-46) 100%,var(--custom-theme-text-color) var(--custom-theme-text-color-amount));
+        --togglebutton-critical-icon-default: color-mix(in oklab,var(--neutral-12) 100%,var(--custom-theme-text-color) var(--custom-theme-text-color-amount));
+        --togglebutton-critical-icon-hover: color-mix(in oklab,var(--neutral-12) 100%,var(--custom-theme-text-color) var(--custom-theme-text-color-amount));
+        --togglebutton-critical-icon-selected: color-mix(in oklab,var(--red-new-46) 100%,var(--custom-theme-text-color) var(--custom-theme-text-color-amount));
+        --togglebutton-critical-icon-selected-hover: color-mix(in oklab,var(--red-new-46) 100%,var(--custom-theme-text-color) var(--custom-theme-text-color-amount));
+        --togglebutton-icon-active: color-mix(in oklab,var(--neutral-12) 100%,var(--custom-theme-text-color) var(--custom-theme-text-color-amount));
+        --togglebutton-icon-default: color-mix(in oklab,var(--neutral-12) 100%,var(--custom-theme-text-color) var(--custom-theme-text-color-amount));
+        --togglebutton-icon-hover: color-mix(in oklab,var(--neutral-12) 100%,var(--custom-theme-text-color) var(--custom-theme-text-color-amount));
+        --togglebutton-icon-only-icon-active: color-mix(in oklab,var(--neutral-10) 100%,var(--custom-theme-text-color) var(--custom-theme-text-color-amount));
+        --togglebutton-icon-only-icon-default: color-mix(in oklab,var(--neutral-12) 100%,var(--custom-theme-text-color) var(--custom-theme-text-color-amount));
+        --togglebutton-icon-only-icon-hover: color-mix(in oklab,var(--neutral-10) 100%,var(--custom-theme-text-color) var(--custom-theme-text-color-amount));
+        --togglebutton-icon-only-icon-selected: color-mix(in oklab,var(--neutral-10) 100%,var(--custom-theme-text-color) var(--custom-theme-text-color-amount));
+        --togglebutton-icon-only-icon-selected-hover: color-mix(in oklab,var(--neutral-10) 100%,var(--custom-theme-text-color) var(--custom-theme-text-color-amount));
+        --togglebutton-icon-selected: color-mix(in oklab,var(--neutral-10) 100%,var(--custom-theme-text-color) var(--custom-theme-text-color-amount));
+        --togglebutton-icon-selected-hover: color-mix(in oklab,var(--neutral-10) 100%,var(--custom-theme-text-color) var(--custom-theme-text-color-amount));
+        --user-profile-activity-toolbar-background: color-mix(in oklab,var(--neutral-88) 100%,var(--custom-theme-base-color) var(--custom-theme-base-color-amount));
+        --user-profile-background-hover: color-mix(in oklab,hsl(var(--opacity-12-hsl)/0.12156862745098039) 100%,hsl(var(--custom-theme-base-color-hsl)/0.12156862745098039) var(--custom-theme-base-color-amount));
+        --user-profile-border: color-mix(in oklab,hsl(var(--opacity-20-hsl)/0.2) 100%,hsl(var(--custom-theme-base-color-hsl)/0.2) var(--custom-theme-border-color-amount,var(--custom-theme-base-color-amount)));
+        --user-profile-note-background-focus: color-mix(in oklab,var(--neutral-100) 100%,var(--custom-theme-base-color) var(--custom-theme-base-color-amount));
+        --user-profile-overlay-background: color-mix(in oklab,var(--neutral-88) 100%,var(--custom-theme-base-color) var(--custom-theme-base-color-amount));
+        --user-profile-overlay-background-hover: color-mix(in oklab,hsl(var(--opacity-12-hsl)/0.12156862745098039) 100%,hsl(var(--custom-theme-base-color-hsl)/0.12156862745098039) var(--custom-theme-base-color-amount));
+        --user-profile-toolbar-background: color-mix(in oklab,var(--neutral-88) 100%,var(--custom-theme-base-color) var(--custom-theme-base-color-amount));
+        --user-profile-toolbar-border: color-mix(in oklab,hsl(var(--opacity-16-hsl)/0.1607843137254902) 100%,hsl(var(--custom-theme-base-color-hsl)/0.1607843137254902) var(--custom-theme-border-color-amount,var(--custom-theme-base-color-amount)))
+    }
+}
+
+html.theme-dark, html .theme-dark {
+    --custom-background-gradient-color: 0 0 0;
+    --custom-background-gradient-opacity-chat: clamp(0,calc(var(--custom-background-gradient-opacity-multiplier, 1)*0.8),1);
+    --custom-background-gradient-highest-opacity: clamp(0,calc(var(--custom-background-gradient-opacity-multiplier, 1)*0.65),1);
+    --custom-background-gradient-lowest-opacity: clamp(0,calc(var(--custom-background-gradient-opacity-multiplier, 1)*0.9),1);
+    --custom-background-gradient-lower-opacity: clamp(0,calc(var(--custom-background-gradient-opacity-multiplier, 1)*0.85),1);
+    --custom-background-gradient-low-opacity: clamp(0,calc(var(--custom-background-gradient-opacity-multiplier, 1)*0.8),1);
+    --custom-background-gradient-high-opacity: clamp(0,calc(var(--custom-background-gradient-opacity-multiplier, 1)*0.75),1);
+    --custom-background-gradient-higher-opacity: clamp(0,calc(var(--custom-background-gradient-opacity-multiplier, 1)*0.7),1);
+    --custom-background-gradient-opacity-app-frame: var(--custom-background-gradient-higher-opacity)
+}
+html.theme-dark.custom-client-theme, html .theme-dark.custom-client-theme {
+    --custom-background-gradient-lowest-opacity: calc(0.54 + var(--custom-background-gradient-opacity-mix-amount, 1)*0.4*0.9);
+    --custom-background-gradient-lower-opacity: calc(0.51 + var(--custom-background-gradient-opacity-mix-amount, 1)*0.4*0.85);
+    --custom-background-gradient-low-opacity: calc(0.48 + var(--custom-background-gradient-opacity-mix-amount, 1)*0.4*0.8);
+    --custom-background-gradient-high-opacity: calc(0.45 + var(--custom-background-gradient-opacity-mix-amount, 1)*0.4*0.75);
+    --custom-background-gradient-higher-opacity: calc(0.42 + var(--custom-background-gradient-opacity-mix-amount, 1)*0.4*0.7);
+    --custom-background-gradient-opacity-chat: calc(0.48 + var(--custom-background-gradient-opacity-mix-amount, 1)*0.4*0.8);
+    --custom-background-gradient-highest-opacity: calc(0.39 + var(--custom-background-gradient-opacity-mix-amount, 1)*0.4*0.65)
+}
+
+html.theme-dark, html .theme-dark {
+    --custom-theme-base-color: var(--custom-theme-base-color-dark);
+    --custom-theme-text-color: var(--custom-theme-text-color-dark);
+    --custom-theme-base-color-hsl: var(--custom-theme-base-color-dark-hsl)
+}
+
+
+html.theme-dark.custom-client-theme .modeMuted_TNyK-N .icon_TNyK-N,
+html.theme-dark.custom-client-theme .modeMuted_TNyK-N .name_TNyK-N {
+    color: color-mix(in oklab, var(--text-muted) 40%, transparent)
+}
+html.theme-dark.custom-client-theme .modeMuted_TNyK-N:hover .icon_TNyK-N,
+html.theme-dark.custom-client-theme .modeMuted_TNyK-N:hover .name_TNyK-N {
+    color: var(--interactive-text-hover)
+}
+
+
+.theme-dark .wrapper_jdr5pz, html.theme-dark .themedSearchBarMobile_u88IQl {
+    background: var(--background-gradient-low);
+}
+
+.theme-dark .themed_ybUK7Z, .theme-dark .header_iar92T {
+    background: var(--background-gradient-lower);
+}
+
+html.theme-dark .rtcSim_FOCwq3,
+html.theme-dark .replyBar_rE8-46,
+html.theme-dark .stackedBars_2x8-Qn,
+html.theme-dark .threadSuggestionBar_rE8-46,
+html.theme-dark .scheduledMessageBar_u2vyAM {
+    background: var(--background-gradient-lowest);
+}
+
+
+.theme-dark .themedMobile_ybUK7Z,
+.theme-dark .themedHeaderMobile_XH4OpX, 
+html.theme-dark .themedHeaderMobile_u88IQl {
+    background: var(--background-gradient-high);
+}
+
+
+html.theme-dark .embedFull_XyW1ZT {
+    --__spoiler-background-color--hidden: var(--primary-760);
+    --__spoiler-background-color--hidden--hover: hsl(var(--primary-760-hsl)/0.8)
+}
+html.theme-dark.custom-client-theme .placeholder_SHcSVi {
+    color: color-mix(in oklab, var(--text-default) 40%, transparent)
+}
+html.theme-dark .textAreaMobileThemed_2x8-Qn {
+    margin-top: 16px
+}
+html.theme-dark .containerSidenav_XtY2mm {
+    background: inherit
+}
+
+html.theme-midnight .role_p3g15p{
+    --bg-base-color: hsl(0 calc(var(--saturation-factor, 1) * 0%) 0%/1)
+}

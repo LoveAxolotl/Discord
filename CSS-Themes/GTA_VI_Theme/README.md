@@ -5,7 +5,9 @@ Allowes you to use Discord's limited edition GTA theme.
 ![Discord's Home/DMs Icon](https://i.imgur.com/eAzRve5.png)
 
 ## Themes
-* [Theme-Dark](./Theme-Dark.css): theme-dark, theme-darker, theme-midnight
+* [Theme-Dark](./Theme-Dark/Theme-Dark.css.css): theme-dark
+* [Theme-Darker](./Theme-Dark/Theme-Darker.css): theme-darker
+* [Theme-Midnight](./Theme-Dark/Theme-Midnight.css): theme-midnight
 * [Theme-Light](./Theme-Light.css): theme-light
 * [Theme-High-Contrast](./Theme-High-Contrast.css): high-contrast-mode
 
@@ -16,8 +18,8 @@ Allowes you to use Discord's limited edition GTA theme.
   ```css
   /* The main theme */
   @import url("https://github.com/LoveAxolotl/Discord/raw/refs/heads/main/CSS-Themes/GTA_VI_Theme/GTA_VI.theme.css");
-  /* The variables based on what theme you use */
-  @import url("https://github.com/LoveAxolotl/Discord/raw/refs/heads/main/CSS-Themes/GTA_VI_Theme/Theme-Dark.css");
+  /* The variables based on what theme you use (Theme-Dark/Theme-Dark in this example) */
+  @import url("https://github.com/LoveAxolotl/Discord/raw/refs/heads/main/CSS-Themes/GTA_VI_Theme/Theme-Dark/Theme-Dark.css");
   /* If you use High-Contrast */
   @import url("https://github.com/LoveAxolotl/Discord/raw/refs/heads/main/CSS-Themes/GTA_VI_Theme/Theme-High-Contrast.css");
   ```
