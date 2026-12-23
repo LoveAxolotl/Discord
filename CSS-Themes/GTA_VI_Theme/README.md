@@ -5,7 +5,7 @@ Allowes you to use Discord's limited edition GTA theme.
 ![Discord's Home/DMs Icon](https://i.imgur.com/eAzRve5.png)
 
 ## Themes
-* [Theme-Dark](./Theme-Dark/Theme-Dark.css.css): theme-dark
+* [Theme-Dark](./Theme-Dark/Theme-Dark.css): theme-dark
 * [Theme-Darker](./Theme-Dark/Theme-Darker.css): theme-darker
 * [Theme-Midnight](./Theme-Dark/Theme-Midnight.css): theme-midnight
 * [Theme-Light](./Theme-Light.css): theme-light
